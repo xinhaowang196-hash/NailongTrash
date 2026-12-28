@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleExecutable</key><string>DragonTrash</string>
+    <key>CFBundleIdentifier</key><string>io.github.nailongtrash.DragonTrash</string>
+    <key>CFBundleName</key><string>奶龙废纸篓</string>
+    <key>CFBundleDisplayName</key><string>奶龙废纸篓</string>
+    <key>CFBundleIconFile</key><string>Dragon.icns</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSDesktopFolderUsageDescription</key><string>将你拖到奶龙上的桌面项目移到系统废纸篓。</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>将你拖到奶龙上的文稿移到系统废纸篓。</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>将你拖到奶龙上的下载项目移到系统废纸篓。</string>
+</dict>
+</plist>
